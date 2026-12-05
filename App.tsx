@@ -116,8 +116,6 @@ const App: React.FC = () => {
     // This allows user to see "Win/Loss" badge even if game isn't actually over in real life
     setGames(prevGames => prevGames.map(g => {
       if (g.id === game.id) {
-        // Assume home wins for test
-        const homeWon = true; 
         return {
           ...g,
           status: GameStatus.FINISHED,
