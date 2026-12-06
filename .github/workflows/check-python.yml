@@ -1,0 +1,21 @@
+name: Check Python Scripts
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check-python:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Check Python script integrity
+        run: npm run check:python
