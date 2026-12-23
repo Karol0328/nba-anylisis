@@ -696,35 +696,35 @@
       {
         "key": "fanduel",
         "title": "FanDuel",
-        "last_update": "2026-12-22T20:15:24Z",
+        "last_update": "2026-12-23T01:58:58Z",
         "markets": [
           {
             "key": "h2h",
-            "last_update": "2026-12-22T20:15:24Z",
+            "last_update": "2026-12-23T01:58:58Z",
             "outcomes": [
               {
                 "name": "Dallas Mavericks",
-                "price": 2.28
+                "price": 1.68
               },
               {
                 "name": "Golden State Warriors",
-                "price": 1.66
+                "price": 2.24
               }
             ]
           },
           {
             "key": "spreads",
-            "last_update": "2026-12-22T20:15:24Z",
+            "last_update": "2026-12-23T01:58:58Z",
             "outcomes": [
               {
                 "name": "Dallas Mavericks",
-                "price": 1.85,
-                "point": 3.5
+                "price": 1.96,
+                "point": -3.5
               },
               {
                 "name": "Golden State Warriors",
-                "price": 1.96,
-                "point": -3.5
+                "price": 1.85,
+                "point": 3.5
               }
             ]
           }
@@ -733,34 +733,340 @@
       {
         "key": "betrivers",
         "title": "BetRivers",
-        "last_update": "2026-12-22T20:15:10Z",
+        "last_update": "2026-12-23T01:58:58Z",
         "markets": [
           {
             "key": "h2h",
-            "last_update": "2026-12-22T20:15:10Z",
+            "last_update": "2026-12-23T01:58:58Z",
             "outcomes": [
               {
                 "name": "Dallas Mavericks",
-                "price": 2.28
+                "price": 1.67
               },
               {
                 "name": "Golden State Warriors",
-                "price": 1.65
+                "price": 2.23
               }
             ]
           },
           {
             "key": "spreads",
-            "last_update": "2026-12-22T20:15:10Z",
+            "last_update": "2026-12-23T01:58:58Z",
             "outcomes": [
               {
                 "name": "Dallas Mavericks",
                 "price": 1.85,
-                "point": 3.5
+                "point": -2.5
               },
               {
                 "name": "Golden State Warriors",
-                "price": 1.94,
+                "price": 1.93,
+                "point": 2.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "draftkings",
+        "title": "DraftKings",
+        "last_update": "2026-12-23T01:58:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:58:20Z",
+            "outcomes": [
+              {
+                "name": "Dallas Mavericks",
+                "price": 1.65
+              },
+              {
+                "name": "Golden State Warriors",
+                "price": 2.29
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:20Z",
+            "outcomes": [
+              {
+                "name": "Dallas Mavericks",
+                "price": 1.93,
+                "point": -3.5
+              },
+              {
+                "name": "Golden State Warriors",
+                "price": 1.89,
+                "point": 3.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betmgm",
+        "title": "BetMGM",
+        "last_update": "2026-12-23T01:58:46Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:58:46Z",
+            "outcomes": [
+              {
+                "name": "Dallas Mavericks",
+                "price": 1.65
+              },
+              {
+                "name": "Golden State Warriors",
+                "price": 2.3
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:46Z",
+            "outcomes": [
+              {
+                "name": "Dallas Mavericks",
+                "price": 1.98,
+                "point": -3.5
+              },
+              {
+                "name": "Golden State Warriors",
+                "price": 1.85,
+                "point": 3.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "lowvig",
+        "title": "LowVig.ag",
+        "last_update": "2026-12-23T01:58:54Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:58:53Z",
+            "outcomes": [
+              {
+                "name": "Dallas Mavericks",
+                "price": 1.64
+              },
+              {
+                "name": "Golden State Warriors",
+                "price": 2.37
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:53Z",
+            "outcomes": [
+              {
+                "name": "Dallas Mavericks",
+                "price": 1.9,
+                "point": -3
+              },
+              {
+                "name": "Golden State Warriors",
+                "price": 1.99,
+                "point": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betonlineag",
+        "title": "BetOnline.ag",
+        "last_update": "2026-12-23T01:58:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Dallas Mavericks",
+                "price": 1.64
+              },
+              {
+                "name": "Golden State Warriors",
+                "price": 2.36
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Dallas Mavericks",
+                "price": 1.87,
+                "point": -3
+              },
+              {
+                "name": "Golden State Warriors",
+                "price": 1.95,
+                "point": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "bovada",
+        "title": "Bovada",
+        "last_update": "2026-12-23T01:58:22Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:58:22Z",
+            "outcomes": [
+              {
+                "name": "Dallas Mavericks",
+                "price": 1.67
+              },
+              {
+                "name": "Golden State Warriors",
+                "price": 2.3
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:22Z",
+            "outcomes": [
+              {
+                "name": "Dallas Mavericks",
+                "price": 1.91,
+                "point": -3
+              },
+              {
+                "name": "Golden State Warriors",
+                "price": 1.91,
+                "point": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betus",
+        "title": "BetUS",
+        "last_update": "2026-12-23T01:58:40Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:58:40Z",
+            "outcomes": [
+              {
+                "name": "Dallas Mavericks",
+                "price": 1.65
+              },
+              {
+                "name": "Golden State Warriors",
+                "price": 2.34
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:40Z",
+            "outcomes": [
+              {
+                "name": "Dallas Mavericks",
+                "price": 1.87,
+                "point": -3
+              },
+              {
+                "name": "Golden State Warriors",
+                "price": 1.95,
+                "point": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "mybookieag",
+        "title": "MyBookie.ag",
+        "last_update": "2026-12-23T01:57:09Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:57:09Z",
+            "outcomes": [
+              {
+                "name": "Dallas Mavericks",
+                "price": 1.67
+              },
+              {
+                "name": "Golden State Warriors",
+                "price": 2.27
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:57:09Z",
+            "outcomes": [
+              {
+                "name": "Dallas Mavericks",
+                "price": 1.91,
+                "point": -3
+              },
+              {
+                "name": "Golden State Warriors",
+                "price": 1.91,
+                "point": 3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "338167cb668384462a7a143b13009b8f",
+    "sport_key": "basketball_nba",
+    "sport_title": "NBA",
+    "commence_time": "2026-12-24T00:10:00Z",
+    "home_team": "Orlando Magic",
+    "away_team": "Charlotte Hornets",
+    "bookmakers": [
+      {
+        "key": "fanduel",
+        "title": "FanDuel",
+        "last_update": "2026-12-23T01:58:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Charlotte Hornets",
+                "price": 2.26
+              },
+              {
+                "name": "Orlando Magic",
+                "price": 1.68
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Charlotte Hornets",
+                "price": 1.91,
+                "point": 3.5
+              },
+              {
+                "name": "Orlando Magic",
+                "price": 1.91,
                 "point": -3.5
               }
             ]
@@ -770,71 +1076,34 @@
       {
         "key": "draftkings",
         "title": "DraftKings",
-        "last_update": "2026-12-22T20:13:31Z",
+        "last_update": "2026-12-23T01:58:20Z",
         "markets": [
           {
             "key": "h2h",
-            "last_update": "2026-12-22T20:13:31Z",
+            "last_update": "2026-12-23T01:58:20Z",
             "outcomes": [
               {
-                "name": "Dallas Mavericks",
-                "price": 2.24
+                "name": "Charlotte Hornets",
+                "price": 2.25
               },
               {
-                "name": "Golden State Warriors",
+                "name": "Orlando Magic",
                 "price": 1.68
               }
             ]
           },
           {
             "key": "spreads",
-            "last_update": "2026-12-22T20:13:31Z",
+            "last_update": "2026-12-23T01:58:20Z",
             "outcomes": [
               {
-                "name": "Dallas Mavericks",
-                "price": 1.96,
+                "name": "Charlotte Hornets",
+                "price": 1.97,
                 "point": 2.5
               },
               {
-                "name": "Golden State Warriors",
-                "price": 1.86,
-                "point": -2.5
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "key": "betmgm",
-        "title": "BetMGM",
-        "last_update": "2026-12-22T20:14:59Z",
-        "markets": [
-          {
-            "key": "h2h",
-            "last_update": "2026-12-22T20:14:59Z",
-            "outcomes": [
-              {
-                "name": "Dallas Mavericks",
-                "price": 2.25
-              },
-              {
-                "name": "Golden State Warriors",
-                "price": 1.67
-              }
-            ]
-          },
-          {
-            "key": "spreads",
-            "last_update": "2026-12-22T20:14:59Z",
-            "outcomes": [
-              {
-                "name": "Dallas Mavericks",
-                "price": 1.98,
-                "point": 2.5
-              },
-              {
-                "name": "Golden State Warriors",
-                "price": 1.87,
+                "name": "Orlando Magic",
+                "price": 1.85,
                 "point": -2.5
               }
             ]
@@ -844,34 +1113,20 @@
       {
         "key": "lowvig",
         "title": "LowVig.ag",
-        "last_update": "2026-12-22T20:15:31Z",
+        "last_update": "2026-12-23T01:58:54Z",
         "markets": [
           {
-            "key": "h2h",
-            "last_update": "2026-12-22T20:15:31Z",
-            "outcomes": [
-              {
-                "name": "Dallas Mavericks",
-                "price": 2.24
-              },
-              {
-                "name": "Golden State Warriors",
-                "price": 1.71
-              }
-            ]
-          },
-          {
             "key": "spreads",
-            "last_update": "2026-12-22T20:15:31Z",
+            "last_update": "2026-12-23T01:58:53Z",
             "outcomes": [
               {
-                "name": "Dallas Mavericks",
-                "price": 1.91,
+                "name": "Charlotte Hornets",
+                "price": 1.94,
                 "point": 3
               },
               {
-                "name": "Golden State Warriors",
-                "price": 1.98,
+                "name": "Orlando Magic",
+                "price": 1.94,
                 "point": -3
               }
             ]
@@ -881,34 +1136,20 @@
       {
         "key": "betonlineag",
         "title": "BetOnline.ag",
-        "last_update": "2026-12-22T20:15:26Z",
+        "last_update": "2026-12-23T01:58:58Z",
         "markets": [
           {
-            "key": "h2h",
-            "last_update": "2026-12-22T20:15:26Z",
-            "outcomes": [
-              {
-                "name": "Dallas Mavericks",
-                "price": 2.22
-              },
-              {
-                "name": "Golden State Warriors",
-                "price": 1.7
-              }
-            ]
-          },
-          {
             "key": "spreads",
-            "last_update": "2026-12-22T20:15:26Z",
+            "last_update": "2026-12-23T01:58:58Z",
             "outcomes": [
               {
-                "name": "Dallas Mavericks",
-                "price": 1.88,
+                "name": "Charlotte Hornets",
+                "price": 1.91,
                 "point": 3
               },
               {
-                "name": "Golden State Warriors",
-                "price": 1.94,
+                "name": "Orlando Magic",
+                "price": 1.91,
                 "point": -3
               }
             ]
@@ -916,111 +1157,1706 @@
         ]
       },
       {
-        "key": "bovada",
-        "title": "Bovada",
-        "last_update": "2026-12-22T20:14:23Z",
+        "key": "betmgm",
+        "title": "BetMGM",
+        "last_update": "2026-12-23T01:58:46Z",
         "markets": [
           {
             "key": "h2h",
-            "last_update": "2026-12-22T20:14:23Z",
+            "last_update": "2026-12-23T01:58:46Z",
             "outcomes": [
               {
-                "name": "Dallas Mavericks",
+                "name": "Charlotte Hornets",
                 "price": 2.25
               },
               {
-                "name": "Golden State Warriors",
-                "price": 1.69
-              }
-            ]
-          },
-          {
-            "key": "spreads",
-            "last_update": "2026-12-22T20:14:23Z",
-            "outcomes": [
-              {
-                "name": "Dallas Mavericks",
-                "price": 1.91,
-                "point": 3
-              },
-              {
-                "name": "Golden State Warriors",
-                "price": 1.91,
-                "point": -3
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "key": "betus",
-        "title": "BetUS",
-        "last_update": "2026-12-22T20:15:16Z",
-        "markets": [
-          {
-            "key": "h2h",
-            "last_update": "2026-12-22T20:15:16Z",
-            "outcomes": [
-              {
-                "name": "Dallas Mavericks",
-                "price": 2.2
-              },
-              {
-                "name": "Golden State Warriors",
-                "price": 1.71
-              }
-            ]
-          },
-          {
-            "key": "spreads",
-            "last_update": "2026-12-22T20:15:16Z",
-            "outcomes": [
-              {
-                "name": "Dallas Mavericks",
-                "price": 1.91,
-                "point": 3
-              },
-              {
-                "name": "Golden State Warriors",
-                "price": 1.91,
-                "point": -3
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "key": "mybookieag",
-        "title": "MyBookie.ag",
-        "last_update": "2026-12-22T20:14:03Z",
-        "markets": [
-          {
-            "key": "h2h",
-            "last_update": "2026-12-22T20:14:03Z",
-            "outcomes": [
-              {
-                "name": "Dallas Mavericks",
-                "price": 2.21
-              },
-              {
-                "name": "Golden State Warriors",
+                "name": "Orlando Magic",
                 "price": 1.67
               }
             ]
           },
           {
             "key": "spreads",
-            "last_update": "2026-12-22T20:14:03Z",
+            "last_update": "2026-12-23T01:58:46Z",
             "outcomes": [
               {
-                "name": "Dallas Mavericks",
+                "name": "Charlotte Hornets",
+                "price": 1.87,
+                "point": 3.5
+              },
+              {
+                "name": "Orlando Magic",
+                "price": 1.95,
+                "point": -3.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betrivers",
+        "title": "BetRivers",
+        "last_update": "2026-12-23T01:58:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Charlotte Hornets",
+                "price": 2.25
+              },
+              {
+                "name": "Orlando Magic",
+                "price": 1.65
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Charlotte Hornets",
+                "price": 1.94,
+                "point": 2.5
+              },
+              {
+                "name": "Orlando Magic",
+                "price": 1.85,
+                "point": -2.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "69f628aec5d6e8c8d01f3ed078188c6e",
+    "sport_key": "basketball_nba",
+    "sport_title": "NBA",
+    "commence_time": "2026-12-24T00:40:00Z",
+    "home_team": "Boston Celtics",
+    "away_team": "Portland Trail Blazers",
+    "bookmakers": [
+      {
+        "key": "fanduel",
+        "title": "FanDuel",
+        "last_update": "2026-12-23T01:58:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Boston Celtics",
+                "price": 1.23
+              },
+              {
+                "name": "Portland Trail Blazers",
+                "price": 4.4
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Boston Celtics",
+                "price": 1.87,
+                "point": -9.5
+              },
+              {
+                "name": "Portland Trail Blazers",
+                "price": 1.95,
+                "point": 9.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "draftkings",
+        "title": "DraftKings",
+        "last_update": "2026-12-23T01:58:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:58:20Z",
+            "outcomes": [
+              {
+                "name": "Boston Celtics",
+                "price": 1.24
+              },
+              {
+                "name": "Portland Trail Blazers",
+                "price": 4.24
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:20Z",
+            "outcomes": [
+              {
+                "name": "Boston Celtics",
+                "price": 1.86,
+                "point": -9.5
+              },
+              {
+                "name": "Portland Trail Blazers",
+                "price": 1.96,
+                "point": 9.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betonlineag",
+        "title": "BetOnline.ag",
+        "last_update": "2026-12-23T01:58:58Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Boston Celtics",
                 "price": 1.91,
+                "point": -10
+              },
+              {
+                "name": "Portland Trail Blazers",
+                "price": 1.91,
+                "point": 10
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "lowvig",
+        "title": "LowVig.ag",
+        "last_update": "2026-12-23T01:58:54Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:54Z",
+            "outcomes": [
+              {
+                "name": "Boston Celtics",
+                "price": 1.94,
+                "point": -10
+              },
+              {
+                "name": "Portland Trail Blazers",
+                "price": 1.94,
+                "point": 10
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betrivers",
+        "title": "BetRivers",
+        "last_update": "2026-12-23T01:58:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Boston Celtics",
+                "price": 1.24
+              },
+              {
+                "name": "Portland Trail Blazers",
+                "price": 4.2
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Boston Celtics",
+                "price": 1.87,
+                "point": -9.5
+              },
+              {
+                "name": "Portland Trail Blazers",
+                "price": 1.88,
+                "point": 9.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betmgm",
+        "title": "BetMGM",
+        "last_update": "2026-12-23T01:58:46Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:58:46Z",
+            "outcomes": [
+              {
+                "name": "Boston Celtics",
+                "price": 1.24
+              },
+              {
+                "name": "Portland Trail Blazers",
+                "price": 4.33
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:46Z",
+            "outcomes": [
+              {
+                "name": "Boston Celtics",
+                "price": 1.98,
+                "point": -10.5
+              },
+              {
+                "name": "Portland Trail Blazers",
+                "price": 1.87,
+                "point": 10.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b1e9a52f3e419403923222a22a6927ad",
+    "sport_key": "basketball_nba",
+    "sport_title": "NBA",
+    "commence_time": "2026-12-24T00:40:00Z",
+    "home_team": "Brooklyn Nets",
+    "away_team": "San Antonio Spurs",
+    "bookmakers": [
+      {
+        "key": "fanduel",
+        "title": "FanDuel",
+        "last_update": "2026-12-23T01:58:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Brooklyn Nets",
+                "price": 5.2
+              },
+              {
+                "name": "San Antonio Spurs",
+                "price": 1.18
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Brooklyn Nets",
+                "price": 1.91,
+                "point": 11.5
+              },
+              {
+                "name": "San Antonio Spurs",
+                "price": 1.91,
+                "point": -11.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "draftkings",
+        "title": "DraftKings",
+        "last_update": "2026-12-23T01:58:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:58:20Z",
+            "outcomes": [
+              {
+                "name": "Brooklyn Nets",
+                "price": 4.98
+              },
+              {
+                "name": "San Antonio Spurs",
+                "price": 1.19
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:20Z",
+            "outcomes": [
+              {
+                "name": "Brooklyn Nets",
+                "price": 1.88,
+                "point": 11.5
+              },
+              {
+                "name": "San Antonio Spurs",
+                "price": 1.94,
+                "point": -11.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "lowvig",
+        "title": "LowVig.ag",
+        "last_update": "2026-12-23T01:58:54Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:53Z",
+            "outcomes": [
+              {
+                "name": "Brooklyn Nets",
+                "price": 1.94,
+                "point": 11
+              },
+              {
+                "name": "San Antonio Spurs",
+                "price": 1.94,
+                "point": -11
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betonlineag",
+        "title": "BetOnline.ag",
+        "last_update": "2026-12-23T01:58:58Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Brooklyn Nets",
+                "price": 1.91,
+                "point": 11
+              },
+              {
+                "name": "San Antonio Spurs",
+                "price": 1.91,
+                "point": -11
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betmgm",
+        "title": "BetMGM",
+        "last_update": "2026-12-23T01:58:46Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:58:46Z",
+            "outcomes": [
+              {
+                "name": "Brooklyn Nets",
+                "price": 5.25
+              },
+              {
+                "name": "San Antonio Spurs",
+                "price": 1.18
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:46Z",
+            "outcomes": [
+              {
+                "name": "Brooklyn Nets",
+                "price": 1.87,
+                "point": 11.5
+              },
+              {
+                "name": "San Antonio Spurs",
+                "price": 1.95,
+                "point": -11.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betrivers",
+        "title": "BetRivers",
+        "last_update": "2026-12-23T01:58:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Brooklyn Nets",
+                "price": 5.2
+              },
+              {
+                "name": "San Antonio Spurs",
+                "price": 1.16
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Brooklyn Nets",
+                "price": 1.92,
+                "point": 11.5
+              },
+              {
+                "name": "San Antonio Spurs",
+                "price": 1.88,
+                "point": -11.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "affeb76a197c29ca2f630ff87615cc1b",
+    "sport_key": "basketball_nba",
+    "sport_title": "NBA",
+    "commence_time": "2026-12-24T00:40:00Z",
+    "home_team": "Miami Heat",
+    "away_team": "Chicago Bulls",
+    "bookmakers": [
+      {
+        "key": "fanduel",
+        "title": "FanDuel",
+        "last_update": "2026-12-23T01:58:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Chicago Bulls",
+                "price": 3.75
+              },
+              {
+                "name": "Miami Heat",
+                "price": 1.29
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Chicago Bulls",
+                "price": 1.93,
+                "point": 8.5
+              },
+              {
+                "name": "Miami Heat",
+                "price": 1.89,
+                "point": -8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betrivers",
+        "title": "BetRivers",
+        "last_update": "2026-12-23T01:58:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Chicago Bulls",
+                "price": 3.7
+              },
+              {
+                "name": "Miami Heat",
+                "price": 1.29
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Chicago Bulls",
+                "price": 1.85,
+                "point": 8.5
+              },
+              {
+                "name": "Miami Heat",
+                "price": 1.94,
+                "point": -8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betonlineag",
+        "title": "BetOnline.ag",
+        "last_update": "2026-12-23T01:58:58Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Chicago Bulls",
+                "price": 1.95,
+                "point": 8
+              },
+              {
+                "name": "Miami Heat",
+                "price": 1.87,
+                "point": -8
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "lowvig",
+        "title": "LowVig.ag",
+        "last_update": "2026-12-23T01:58:54Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:53Z",
+            "outcomes": [
+              {
+                "name": "Chicago Bulls",
+                "price": 1.99,
+                "point": 8
+              },
+              {
+                "name": "Miami Heat",
+                "price": 1.9,
+                "point": -8
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "draftkings",
+        "title": "DraftKings",
+        "last_update": "2026-12-23T01:58:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:58:20Z",
+            "outcomes": [
+              {
+                "name": "Chicago Bulls",
+                "price": 3.68
+              },
+              {
+                "name": "Miami Heat",
+                "price": 1.3
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:20Z",
+            "outcomes": [
+              {
+                "name": "Chicago Bulls",
+                "price": 1.91,
+                "point": 8.5
+              },
+              {
+                "name": "Miami Heat",
+                "price": 1.91,
+                "point": -8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betmgm",
+        "title": "BetMGM",
+        "last_update": "2026-12-23T01:58:46Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:58:46Z",
+            "outcomes": [
+              {
+                "name": "Chicago Bulls",
+                "price": 3.75
+              },
+              {
+                "name": "Miami Heat",
+                "price": 1.29
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:46Z",
+            "outcomes": [
+              {
+                "name": "Chicago Bulls",
+                "price": 1.89,
+                "point": 8.5
+              },
+              {
+                "name": "Miami Heat",
+                "price": 1.93,
+                "point": -8.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f280078e36ae003a2ac61fc8b38f3855",
+    "sport_key": "basketball_nba",
+    "sport_title": "NBA",
+    "commence_time": "2026-12-24T00:40:00Z",
+    "home_team": "Philadelphia 76ers",
+    "away_team": "Houston Rockets",
+    "bookmakers": [
+      {
+        "key": "fanduel",
+        "title": "FanDuel",
+        "last_update": "2026-12-23T01:58:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Houston Rockets",
+                "price": 1.48
+              },
+              {
+                "name": "Philadelphia 76ers",
+                "price": 2.76
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Houston Rockets",
+                "price": 1.91,
+                "point": -5.5
+              },
+              {
+                "name": "Philadelphia 76ers",
+                "price": 1.91,
+                "point": 5.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "draftkings",
+        "title": "DraftKings",
+        "last_update": "2026-12-23T01:58:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:58:20Z",
+            "outcomes": [
+              {
+                "name": "Houston Rockets",
+                "price": 1.44
+              },
+              {
+                "name": "Philadelphia 76ers",
+                "price": 2.86
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:20Z",
+            "outcomes": [
+              {
+                "name": "Houston Rockets",
+                "price": 1.87,
+                "point": -5.5
+              },
+              {
+                "name": "Philadelphia 76ers",
+                "price": 1.95,
+                "point": 5.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betonlineag",
+        "title": "BetOnline.ag",
+        "last_update": "2026-12-23T01:58:58Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Houston Rockets",
+                "price": 1.87,
+                "point": -5.5
+              },
+              {
+                "name": "Philadelphia 76ers",
+                "price": 1.95,
+                "point": 5.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "lowvig",
+        "title": "LowVig.ag",
+        "last_update": "2026-12-23T01:58:54Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:53Z",
+            "outcomes": [
+              {
+                "name": "Houston Rockets",
+                "price": 1.9,
+                "point": -5.5
+              },
+              {
+                "name": "Philadelphia 76ers",
+                "price": 1.99,
+                "point": 5.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betrivers",
+        "title": "BetRivers",
+        "last_update": "2026-12-23T01:58:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Houston Rockets",
+                "price": 1.44
+              },
+              {
+                "name": "Philadelphia 76ers",
+                "price": 2.8
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Houston Rockets",
+                "price": 1.85,
+                "point": -5.5
+              },
+              {
+                "name": "Philadelphia 76ers",
+                "price": 1.88,
+                "point": 5.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betmgm",
+        "title": "BetMGM",
+        "last_update": "2026-12-23T01:58:46Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:58:46Z",
+            "outcomes": [
+              {
+                "name": "Houston Rockets",
+                "price": 1.48
+              },
+              {
+                "name": "Philadelphia 76ers",
+                "price": 2.75
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:46Z",
+            "outcomes": [
+              {
+                "name": "Houston Rockets",
+                "price": 1.91,
+                "point": -5.5
+              },
+              {
+                "name": "Philadelphia 76ers",
+                "price": 1.93,
+                "point": 5.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f1da6293477b9faa2c3a31ffa5fbf3f4",
+    "sport_key": "basketball_nba",
+    "sport_title": "NBA",
+    "commence_time": "2026-12-24T00:40:00Z",
+    "home_team": "New York Knicks",
+    "away_team": "Utah Jazz",
+    "bookmakers": [
+      {
+        "key": "fanduel",
+        "title": "FanDuel",
+        "last_update": "2026-12-23T01:58:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "New York Knicks",
+                "price": 1.33
+              },
+              {
+                "name": "Utah Jazz",
+                "price": 3.45
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "New York Knicks",
+                "price": 1.94,
+                "point": -8.5
+              },
+              {
+                "name": "Utah Jazz",
+                "price": 1.88,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betrivers",
+        "title": "BetRivers",
+        "last_update": "2026-12-23T01:58:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "New York Knicks",
+                "price": 1.3
+              },
+              {
+                "name": "Utah Jazz",
+                "price": 3.5
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "New York Knicks",
+                "price": 1.97,
+                "point": -8.5
+              },
+              {
+                "name": "Utah Jazz",
+                "price": 1.83,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "draftkings",
+        "title": "DraftKings",
+        "last_update": "2026-12-23T01:58:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:58:20Z",
+            "outcomes": [
+              {
+                "name": "New York Knicks",
+                "price": 1.35
+              },
+              {
+                "name": "Utah Jazz",
+                "price": 3.35
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:20Z",
+            "outcomes": [
+              {
+                "name": "New York Knicks",
+                "price": 1.95,
+                "point": -8.5
+              },
+              {
+                "name": "Utah Jazz",
+                "price": 1.86,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "lowvig",
+        "title": "LowVig.ag",
+        "last_update": "2026-12-23T01:58:54Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:53Z",
+            "outcomes": [
+              {
+                "name": "New York Knicks",
+                "price": 1.99,
+                "point": -8.5
+              },
+              {
+                "name": "Utah Jazz",
+                "price": 1.9,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betonlineag",
+        "title": "BetOnline.ag",
+        "last_update": "2026-12-23T01:58:58Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "New York Knicks",
+                "price": 1.95,
+                "point": -8.5
+              },
+              {
+                "name": "Utah Jazz",
+                "price": 1.87,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betmgm",
+        "title": "BetMGM",
+        "last_update": "2026-12-23T01:58:46Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:58:46Z",
+            "outcomes": [
+              {
+                "name": "New York Knicks",
+                "price": 1.35
+              },
+              {
+                "name": "Utah Jazz",
+                "price": 3.3
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:46Z",
+            "outcomes": [
+              {
+                "name": "New York Knicks",
+                "price": 1.91,
+                "point": -8.5
+              },
+              {
+                "name": "Utah Jazz",
+                "price": 1.93,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a215e7359254ae74596ad8c6867202ab",
+    "sport_key": "basketball_nba",
+    "sport_title": "NBA",
+    "commence_time": "2026-12-24T01:10:00Z",
+    "home_team": "Milwaukee Bucks",
+    "away_team": "Minnesota Timberwolves",
+    "bookmakers": [
+      {
+        "key": "fanduel",
+        "title": "FanDuel",
+        "last_update": "2026-12-23T01:58:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Milwaukee Bucks",
+                "price": 4.8
+              },
+              {
+                "name": "Minnesota Timberwolves",
+                "price": 1.2
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Milwaukee Bucks",
+                "price": 1.95,
+                "point": 9.5
+              },
+              {
+                "name": "Minnesota Timberwolves",
+                "price": 1.87,
+                "point": -9.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "draftkings",
+        "title": "DraftKings",
+        "last_update": "2026-12-23T01:58:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:58:20Z",
+            "outcomes": [
+              {
+                "name": "Milwaukee Bucks",
+                "price": 4.84
+              },
+              {
+                "name": "Minnesota Timberwolves",
+                "price": 1.2
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:20Z",
+            "outcomes": [
+              {
+                "name": "Milwaukee Bucks",
+                "price": 1.89,
+                "point": 10.5
+              },
+              {
+                "name": "Minnesota Timberwolves",
+                "price": 1.93,
+                "point": -10.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betrivers",
+        "title": "BetRivers",
+        "last_update": "2026-12-23T01:58:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Milwaukee Bucks",
+                "price": 4.35
+              },
+              {
+                "name": "Minnesota Timberwolves",
+                "price": 1.22
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Milwaukee Bucks",
+                "price": 1.88,
+                "point": 10.5
+              },
+              {
+                "name": "Minnesota Timberwolves",
+                "price": 1.92,
+                "point": -10.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "lowvig",
+        "title": "LowVig.ag",
+        "last_update": "2026-12-23T01:58:54Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:54Z",
+            "outcomes": [
+              {
+                "name": "Milwaukee Bucks",
+                "price": 1.94,
+                "point": 10.5
+              },
+              {
+                "name": "Minnesota Timberwolves",
+                "price": 1.94,
+                "point": -10.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betonlineag",
+        "title": "BetOnline.ag",
+        "last_update": "2026-12-23T01:58:58Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Milwaukee Bucks",
+                "price": 1.91,
+                "point": 10.5
+              },
+              {
+                "name": "Minnesota Timberwolves",
+                "price": 1.91,
+                "point": -10.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betmgm",
+        "title": "BetMGM",
+        "last_update": "2026-12-23T01:58:46Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:58:46Z",
+            "outcomes": [
+              {
+                "name": "Milwaukee Bucks",
+                "price": 4.75
+              },
+              {
+                "name": "Minnesota Timberwolves",
+                "price": 1.21
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:46Z",
+            "outcomes": [
+              {
+                "name": "Milwaukee Bucks",
+                "price": 1.98,
+                "point": 9.5
+              },
+              {
+                "name": "Minnesota Timberwolves",
+                "price": 1.85,
+                "point": -9.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e98182283bdfd957bebeb75f998a8bd0",
+    "sport_key": "basketball_nba",
+    "sport_title": "NBA",
+    "commence_time": "2026-12-24T02:10:00Z",
+    "home_team": "Phoenix Suns",
+    "away_team": "Indiana Pacers",
+    "bookmakers": [
+      {
+        "key": "fanduel",
+        "title": "FanDuel",
+        "last_update": "2026-12-23T01:58:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Indiana Pacers",
+                "price": 2.18
+              },
+              {
+                "name": "Phoenix Suns",
+                "price": 1.72
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Indiana Pacers",
+                "price": 1.95,
+                "point": 2.5
+              },
+              {
+                "name": "Phoenix Suns",
+                "price": 1.87,
+                "point": -2.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betrivers",
+        "title": "BetRivers",
+        "last_update": "2026-12-23T01:58:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Indiana Pacers",
+                "price": 2.15
+              },
+              {
+                "name": "Phoenix Suns",
+                "price": 1.71
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Indiana Pacers",
+                "price": 2,
+                "point": 1.5
+              },
+              {
+                "name": "Phoenix Suns",
+                "price": 1.82,
+                "point": -1.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "draftkings",
+        "title": "DraftKings",
+        "last_update": "2026-12-23T01:58:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:58:20Z",
+            "outcomes": [
+              {
+                "name": "Indiana Pacers",
+                "price": 2.25
+              },
+              {
+                "name": "Phoenix Suns",
+                "price": 1.68
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:20Z",
+            "outcomes": [
+              {
+                "name": "Indiana Pacers",
+                "price": 1.87,
+                "point": 3.5
+              },
+              {
+                "name": "Phoenix Suns",
+                "price": 1.95,
+                "point": -3.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betonlineag",
+        "title": "BetOnline.ag",
+        "last_update": "2026-12-23T01:58:58Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Indiana Pacers",
+                "price": 1.95,
                 "point": 3
               },
               {
-                "name": "Golden State Warriors",
-                "price": 1.91,
+                "name": "Phoenix Suns",
+                "price": 1.87,
                 "point": -3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "lowvig",
+        "title": "LowVig.ag",
+        "last_update": "2026-12-23T01:58:54Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:54Z",
+            "outcomes": [
+              {
+                "name": "Indiana Pacers",
+                "price": 1.99,
+                "point": 3
+              },
+              {
+                "name": "Phoenix Suns",
+                "price": 1.9,
+                "point": -3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betmgm",
+        "title": "BetMGM",
+        "last_update": "2026-12-23T01:58:46Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:58:46Z",
+            "outcomes": [
+              {
+                "name": "Indiana Pacers",
+                "price": 2.25
+              },
+              {
+                "name": "Phoenix Suns",
+                "price": 1.67
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:46Z",
+            "outcomes": [
+              {
+                "name": "Indiana Pacers",
+                "price": 1.87,
+                "point": 3.5
+              },
+              {
+                "name": "Phoenix Suns",
+                "price": 1.95,
+                "point": -3.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1331ce0cfba4f97459eee111124cdf66",
+    "sport_key": "basketball_nba",
+    "sport_title": "NBA",
+    "commence_time": "2026-12-24T03:10:00Z",
+    "home_team": "Los Angeles Lakers",
+    "away_team": "Denver Nuggets",
+    "bookmakers": [
+      {
+        "key": "fanduel",
+        "title": "FanDuel",
+        "last_update": "2026-12-23T01:58:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Denver Nuggets",
+                "price": 2.42
+              },
+              {
+                "name": "Los Angeles Lakers",
+                "price": 1.6
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Denver Nuggets",
+                "price": 1.88,
+                "point": 4.5
+              },
+              {
+                "name": "Los Angeles Lakers",
+                "price": 1.94,
+                "point": -4.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betrivers",
+        "title": "BetRivers",
+        "last_update": "2026-12-23T01:58:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Denver Nuggets",
+                "price": 2.5
+              },
+              {
+                "name": "Los Angeles Lakers",
+                "price": 1.53
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Denver Nuggets",
+                "price": 1.88,
+                "point": 4.5
+              },
+              {
+                "name": "Los Angeles Lakers",
+                "price": 1.92,
+                "point": -4.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "draftkings",
+        "title": "DraftKings",
+        "last_update": "2026-12-23T01:58:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:58:20Z",
+            "outcomes": [
+              {
+                "name": "Denver Nuggets",
+                "price": 2.55
+              },
+              {
+                "name": "Los Angeles Lakers",
+                "price": 1.54
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:20Z",
+            "outcomes": [
+              {
+                "name": "Denver Nuggets",
+                "price": 1.95,
+                "point": 4.5
+              },
+              {
+                "name": "Los Angeles Lakers",
+                "price": 1.87,
+                "point": -4.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "lowvig",
+        "title": "LowVig.ag",
+        "last_update": "2026-12-23T01:58:54Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:54Z",
+            "outcomes": [
+              {
+                "name": "Denver Nuggets",
+                "price": 1.99,
+                "point": 4.5
+              },
+              {
+                "name": "Los Angeles Lakers",
+                "price": 1.9,
+                "point": -4.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betonlineag",
+        "title": "BetOnline.ag",
+        "last_update": "2026-12-23T01:58:58Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Denver Nuggets",
+                "price": 1.95,
+                "point": 4.5
+              },
+              {
+                "name": "Los Angeles Lakers",
+                "price": 1.87,
+                "point": -4.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betmgm",
+        "title": "BetMGM",
+        "last_update": "2026-12-23T01:58:46Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-23T01:58:46Z",
+            "outcomes": [
+              {
+                "name": "Denver Nuggets",
+                "price": 2.5
+              },
+              {
+                "name": "Los Angeles Lakers",
+                "price": 1.54
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:46Z",
+            "outcomes": [
+              {
+                "name": "Denver Nuggets",
+                "price": 1.93,
+                "point": 4.5
+              },
+              {
+                "name": "Los Angeles Lakers",
+                "price": 1.91,
+                "point": -4.5
               }
             ]
           }
@@ -1039,15 +2875,15 @@
       {
         "key": "fanduel",
         "title": "FanDuel",
-        "last_update": "2026-12-22T20:15:24Z",
+        "last_update": "2026-12-23T01:58:58Z",
         "markets": [
           {
             "key": "h2h",
-            "last_update": "2026-12-22T20:15:24Z",
+            "last_update": "2026-12-23T01:58:58Z",
             "outcomes": [
               {
                 "name": "New York Knicks",
-                "price": 2.4
+                "price": 2.42
               },
               {
                 "name": "San Antonio Spurs",
@@ -1057,7 +2893,7 @@
           },
           {
             "key": "spreads",
-            "last_update": "2026-12-22T20:15:24Z",
+            "last_update": "2026-12-23T01:58:58Z",
             "outcomes": [
               {
                 "name": "New York Knicks",
@@ -1076,11 +2912,11 @@
       {
         "key": "betrivers",
         "title": "BetRivers",
-        "last_update": "2026-12-22T20:15:10Z",
+        "last_update": "2026-12-23T01:58:58Z",
         "markets": [
           {
             "key": "h2h",
-            "last_update": "2026-12-22T20:15:10Z",
+            "last_update": "2026-12-23T01:58:58Z",
             "outcomes": [
               {
                 "name": "New York Knicks",
@@ -1094,7 +2930,7 @@
           },
           {
             "key": "spreads",
-            "last_update": "2026-12-22T20:15:10Z",
+            "last_update": "2026-12-23T01:58:58Z",
             "outcomes": [
               {
                 "name": "New York Knicks",
@@ -1113,11 +2949,11 @@
       {
         "key": "draftkings",
         "title": "DraftKings",
-        "last_update": "2026-12-22T20:15:30Z",
+        "last_update": "2026-12-23T01:58:20Z",
         "markets": [
           {
             "key": "h2h",
-            "last_update": "2026-12-22T20:15:30Z",
+            "last_update": "2026-12-23T01:58:20Z",
             "outcomes": [
               {
                 "name": "New York Knicks",
@@ -1131,7 +2967,7 @@
           },
           {
             "key": "spreads",
-            "last_update": "2026-12-22T20:15:30Z",
+            "last_update": "2026-12-23T01:58:20Z",
             "outcomes": [
               {
                 "name": "New York Knicks",
@@ -1150,11 +2986,11 @@
       {
         "key": "betmgm",
         "title": "BetMGM",
-        "last_update": "2026-12-22T20:14:59Z",
+        "last_update": "2026-12-23T01:58:46Z",
         "markets": [
           {
             "key": "h2h",
-            "last_update": "2026-12-22T20:14:59Z",
+            "last_update": "2026-12-23T01:58:46Z",
             "outcomes": [
               {
                 "name": "New York Knicks",
@@ -1168,16 +3004,16 @@
           },
           {
             "key": "spreads",
-            "last_update": "2026-12-22T20:14:59Z",
+            "last_update": "2026-12-23T01:58:46Z",
             "outcomes": [
               {
                 "name": "New York Knicks",
-                "price": 1.91,
+                "price": 1.93,
                 "point": 3.5
               },
               {
                 "name": "San Antonio Spurs",
-                "price": 1.93,
+                "price": 1.91,
                 "point": -3.5
               }
             ]
@@ -1187,11 +3023,11 @@
       {
         "key": "bovada",
         "title": "Bovada",
-        "last_update": "2026-12-22T20:14:23Z",
+        "last_update": "2026-12-23T01:58:22Z",
         "markets": [
           {
             "key": "h2h",
-            "last_update": "2026-12-22T20:14:23Z",
+            "last_update": "2026-12-23T01:58:22Z",
             "outcomes": [
               {
                 "name": "New York Knicks",
@@ -1205,7 +3041,7 @@
           },
           {
             "key": "spreads",
-            "last_update": "2026-12-22T20:14:23Z",
+            "last_update": "2026-12-23T01:58:22Z",
             "outcomes": [
               {
                 "name": "New York Knicks",
@@ -1215,6 +3051,52 @@
               {
                 "name": "San Antonio Spurs",
                 "price": 1.91,
+                "point": -3.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betonlineag",
+        "title": "BetOnline.ag",
+        "last_update": "2026-12-23T01:58:58Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "New York Knicks",
+                "price": 1.91,
+                "point": 3.5
+              },
+              {
+                "name": "San Antonio Spurs",
+                "price": 1.91,
+                "point": -3.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "lowvig",
+        "title": "LowVig.ag",
+        "last_update": "2026-12-23T01:58:54Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:54Z",
+            "outcomes": [
+              {
+                "name": "New York Knicks",
+                "price": 1.94,
+                "point": 3.5
+              },
+              {
+                "name": "San Antonio Spurs",
+                "price": 1.94,
                 "point": -3.5
               }
             ]
@@ -1234,11 +3116,11 @@
       {
         "key": "fanduel",
         "title": "FanDuel",
-        "last_update": "2026-12-22T20:15:24Z",
+        "last_update": "2026-12-23T01:58:58Z",
         "markets": [
           {
             "key": "h2h",
-            "last_update": "2026-12-22T20:15:24Z",
+            "last_update": "2026-12-23T01:58:58Z",
             "outcomes": [
               {
                 "name": "Boston Celtics",
@@ -1246,13 +3128,13 @@
               },
               {
                 "name": "Miami Heat",
-                "price": 2.84
+                "price": 2.88
               }
             ]
           },
           {
             "key": "spreads",
-            "last_update": "2026-12-22T20:15:24Z",
+            "last_update": "2026-12-23T01:58:58Z",
             "outcomes": [
               {
                 "name": "Boston Celtics",
@@ -1271,11 +3153,11 @@
       {
         "key": "betrivers",
         "title": "BetRivers",
-        "last_update": "2026-12-22T20:15:10Z",
+        "last_update": "2026-12-23T01:58:58Z",
         "markets": [
           {
             "key": "h2h",
-            "last_update": "2026-12-22T20:15:10Z",
+            "last_update": "2026-12-23T01:58:58Z",
             "outcomes": [
               {
                 "name": "Boston Celtics",
@@ -1289,7 +3171,7 @@
           },
           {
             "key": "spreads",
-            "last_update": "2026-12-22T20:15:10Z",
+            "last_update": "2026-12-23T01:58:58Z",
             "outcomes": [
               {
                 "name": "Boston Celtics",
@@ -1308,11 +3190,11 @@
       {
         "key": "draftkings",
         "title": "DraftKings",
-        "last_update": "2026-12-22T20:15:30Z",
+        "last_update": "2026-12-23T01:58:20Z",
         "markets": [
           {
             "key": "h2h",
-            "last_update": "2026-12-22T20:15:30Z",
+            "last_update": "2026-12-23T01:58:20Z",
             "outcomes": [
               {
                 "name": "Boston Celtics",
@@ -1326,7 +3208,7 @@
           },
           {
             "key": "spreads",
-            "last_update": "2026-12-22T20:15:30Z",
+            "last_update": "2026-12-23T01:58:20Z",
             "outcomes": [
               {
                 "name": "Boston Celtics",
@@ -1345,34 +3227,34 @@
       {
         "key": "betmgm",
         "title": "BetMGM",
-        "last_update": "2026-12-22T20:14:59Z",
+        "last_update": "2026-12-23T01:58:46Z",
         "markets": [
           {
             "key": "h2h",
-            "last_update": "2026-12-22T20:14:59Z",
+            "last_update": "2026-12-23T01:58:46Z",
             "outcomes": [
               {
                 "name": "Boston Celtics",
-                "price": 1.45
+                "price": 1.44
               },
               {
                 "name": "Miami Heat",
-                "price": 2.8
+                "price": 2.88
               }
             ]
           },
           {
             "key": "spreads",
-            "last_update": "2026-12-22T20:14:59Z",
+            "last_update": "2026-12-23T01:58:46Z",
             "outcomes": [
               {
                 "name": "Boston Celtics",
-                "price": 1.91,
+                "price": 1.93,
                 "point": -6.5
               },
               {
                 "name": "Miami Heat",
-                "price": 1.93,
+                "price": 1.91,
                 "point": 6.5
               }
             ]
@@ -1382,11 +3264,11 @@
       {
         "key": "bovada",
         "title": "Bovada",
-        "last_update": "2026-12-22T20:14:23Z",
+        "last_update": "2026-12-23T01:58:22Z",
         "markets": [
           {
             "key": "h2h",
-            "last_update": "2026-12-22T20:14:23Z",
+            "last_update": "2026-12-23T01:58:22Z",
             "outcomes": [
               {
                 "name": "Boston Celtics",
@@ -1400,7 +3282,7 @@
           },
           {
             "key": "spreads",
-            "last_update": "2026-12-22T20:14:23Z",
+            "last_update": "2026-12-23T01:58:22Z",
             "outcomes": [
               {
                 "name": "Boston Celtics",
@@ -1410,6 +3292,52 @@
               {
                 "name": "Miami Heat",
                 "price": 1.91,
+                "point": 6.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betonlineag",
+        "title": "BetOnline.ag",
+        "last_update": "2026-12-23T01:58:58Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Boston Celtics",
+                "price": 1.91,
+                "point": -6.5
+              },
+              {
+                "name": "Miami Heat",
+                "price": 1.91,
+                "point": 6.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "lowvig",
+        "title": "LowVig.ag",
+        "last_update": "2026-12-23T01:58:54Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:54Z",
+            "outcomes": [
+              {
+                "name": "Boston Celtics",
+                "price": 1.94,
+                "point": -6.5
+              },
+              {
+                "name": "Miami Heat",
+                "price": 1.94,
                 "point": 6.5
               }
             ]
@@ -1429,25 +3357,25 @@
       {
         "key": "fanduel",
         "title": "FanDuel",
-        "last_update": "2026-12-22T20:15:24Z",
+        "last_update": "2026-12-23T01:58:58Z",
         "markets": [
           {
             "key": "h2h",
-            "last_update": "2026-12-22T20:15:24Z",
+            "last_update": "2026-12-23T01:58:58Z",
             "outcomes": [
               {
                 "name": "Los Angeles Lakers",
-                "price": 1.34
+                "price": 1.36
               },
               {
                 "name": "Philadelphia 76ers",
-                "price": 3.35
+                "price": 3.3
               }
             ]
           },
           {
             "key": "spreads",
-            "last_update": "2026-12-22T20:15:24Z",
+            "last_update": "2026-12-23T01:58:58Z",
             "outcomes": [
               {
                 "name": "Los Angeles Lakers",
@@ -1466,11 +3394,11 @@
       {
         "key": "betrivers",
         "title": "BetRivers",
-        "last_update": "2026-12-22T20:15:10Z",
+        "last_update": "2026-12-23T01:58:58Z",
         "markets": [
           {
             "key": "h2h",
-            "last_update": "2026-12-22T20:15:10Z",
+            "last_update": "2026-12-23T01:58:58Z",
             "outcomes": [
               {
                 "name": "Los Angeles Lakers",
@@ -1484,7 +3412,7 @@
           },
           {
             "key": "spreads",
-            "last_update": "2026-12-22T20:15:10Z",
+            "last_update": "2026-12-23T01:58:58Z",
             "outcomes": [
               {
                 "name": "Los Angeles Lakers",
@@ -1503,11 +3431,11 @@
       {
         "key": "draftkings",
         "title": "DraftKings",
-        "last_update": "2026-12-22T20:15:30Z",
+        "last_update": "2026-12-23T01:58:20Z",
         "markets": [
           {
             "key": "h2h",
-            "last_update": "2026-12-22T20:15:30Z",
+            "last_update": "2026-12-23T01:58:20Z",
             "outcomes": [
               {
                 "name": "Los Angeles Lakers",
@@ -1515,17 +3443,17 @@
               },
               {
                 "name": "Philadelphia 76ers",
-                "price": 3.47
+                "price": 3.48
               }
             ]
           },
           {
             "key": "spreads",
-            "last_update": "2026-12-22T20:15:30Z",
+            "last_update": "2026-12-23T01:58:20Z",
             "outcomes": [
               {
                 "name": "Los Angeles Lakers",
-                "price": 1.89,
+                "price": 1.88,
                 "point": -7.5
               },
               {
@@ -1540,11 +3468,11 @@
       {
         "key": "betmgm",
         "title": "BetMGM",
-        "last_update": "2026-12-22T20:14:59Z",
+        "last_update": "2026-12-23T01:58:46Z",
         "markets": [
           {
             "key": "h2h",
-            "last_update": "2026-12-22T20:14:59Z",
+            "last_update": "2026-12-23T01:58:46Z",
             "outcomes": [
               {
                 "name": "Los Angeles Lakers",
@@ -1558,7 +3486,7 @@
           },
           {
             "key": "spreads",
-            "last_update": "2026-12-22T20:14:59Z",
+            "last_update": "2026-12-23T01:58:46Z",
             "outcomes": [
               {
                 "name": "Los Angeles Lakers",
@@ -1577,11 +3505,11 @@
       {
         "key": "bovada",
         "title": "Bovada",
-        "last_update": "2026-12-22T20:14:23Z",
+        "last_update": "2026-12-23T01:58:22Z",
         "markets": [
           {
             "key": "h2h",
-            "last_update": "2026-12-22T20:14:23Z",
+            "last_update": "2026-12-23T01:58:22Z",
             "outcomes": [
               {
                 "name": "Los Angeles Lakers",
@@ -1595,7 +3523,7 @@
           },
           {
             "key": "spreads",
-            "last_update": "2026-12-22T20:14:23Z",
+            "last_update": "2026-12-23T01:58:22Z",
             "outcomes": [
               {
                 "name": "Los Angeles Lakers",
@@ -1605,6 +3533,52 @@
               {
                 "name": "Philadelphia 76ers",
                 "price": 1.91,
+                "point": 7.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betonlineag",
+        "title": "BetOnline.ag",
+        "last_update": "2026-12-23T01:58:58Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Los Angeles Lakers",
+                "price": 1.91,
+                "point": -7.5
+              },
+              {
+                "name": "Philadelphia 76ers",
+                "price": 1.91,
+                "point": 7.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "lowvig",
+        "title": "LowVig.ag",
+        "last_update": "2026-12-23T01:58:54Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:54Z",
+            "outcomes": [
+              {
+                "name": "Los Angeles Lakers",
+                "price": 1.94,
+                "point": -7.5
+              },
+              {
+                "name": "Philadelphia 76ers",
+                "price": 1.94,
                 "point": 7.5
               }
             ]
@@ -1624,11 +3598,11 @@
       {
         "key": "fanduel",
         "title": "FanDuel",
-        "last_update": "2026-12-22T20:15:24Z",
+        "last_update": "2026-12-23T01:58:58Z",
         "markets": [
           {
             "key": "h2h",
-            "last_update": "2026-12-22T20:15:24Z",
+            "last_update": "2026-12-23T01:58:58Z",
             "outcomes": [
               {
                 "name": "Minnesota Timberwolves",
@@ -1642,7 +3616,7 @@
           },
           {
             "key": "spreads",
-            "last_update": "2026-12-22T20:15:24Z",
+            "last_update": "2026-12-23T01:58:58Z",
             "outcomes": [
               {
                 "name": "Minnesota Timberwolves",
@@ -1661,11 +3635,11 @@
       {
         "key": "betrivers",
         "title": "BetRivers",
-        "last_update": "2026-12-22T20:15:10Z",
+        "last_update": "2026-12-23T01:58:58Z",
         "markets": [
           {
             "key": "h2h",
-            "last_update": "2026-12-22T20:15:10Z",
+            "last_update": "2026-12-23T01:58:58Z",
             "outcomes": [
               {
                 "name": "Minnesota Timberwolves",
@@ -1679,7 +3653,7 @@
           },
           {
             "key": "spreads",
-            "last_update": "2026-12-22T20:15:10Z",
+            "last_update": "2026-12-23T01:58:58Z",
             "outcomes": [
               {
                 "name": "Minnesota Timberwolves",
@@ -1698,34 +3672,34 @@
       {
         "key": "draftkings",
         "title": "DraftKings",
-        "last_update": "2026-12-22T20:15:30Z",
+        "last_update": "2026-12-23T01:58:20Z",
         "markets": [
           {
             "key": "h2h",
-            "last_update": "2026-12-22T20:15:30Z",
+            "last_update": "2026-12-23T01:58:20Z",
             "outcomes": [
               {
                 "name": "Minnesota Timberwolves",
-                "price": 1.63
+                "price": 1.61
               },
               {
                 "name": "Oklahoma City Thunder",
-                "price": 2.33
+                "price": 2.37
               }
             ]
           },
           {
             "key": "spreads",
-            "last_update": "2026-12-22T20:15:30Z",
+            "last_update": "2026-12-23T01:58:20Z",
             "outcomes": [
               {
                 "name": "Minnesota Timberwolves",
-                "price": 1.9,
+                "price": 1.88,
                 "point": -3.5
               },
               {
                 "name": "Oklahoma City Thunder",
-                "price": 1.92,
+                "price": 1.94,
                 "point": 3.5
               }
             ]
@@ -1735,35 +3709,35 @@
       {
         "key": "betmgm",
         "title": "BetMGM",
-        "last_update": "2026-12-22T20:14:59Z",
+        "last_update": "2026-12-23T01:58:46Z",
         "markets": [
           {
             "key": "h2h",
-            "last_update": "2026-12-22T20:14:59Z",
+            "last_update": "2026-12-23T01:58:46Z",
             "outcomes": [
               {
                 "name": "Minnesota Timberwolves",
-                "price": 1.62
+                "price": 1.61
               },
               {
                 "name": "Oklahoma City Thunder",
-                "price": 2.3
+                "price": 2.35
               }
             ]
           },
           {
             "key": "spreads",
-            "last_update": "2026-12-22T20:14:59Z",
+            "last_update": "2026-12-23T01:58:46Z",
             "outcomes": [
               {
                 "name": "Minnesota Timberwolves",
-                "price": 1.89,
-                "point": -3.5
+                "price": 1.95,
+                "point": -4.5
               },
               {
                 "name": "Oklahoma City Thunder",
-                "price": 1.95,
-                "point": 3.5
+                "price": 1.89,
+                "point": 4.5
               }
             ]
           }
@@ -1772,11 +3746,11 @@
       {
         "key": "bovada",
         "title": "Bovada",
-        "last_update": "2026-12-22T20:14:23Z",
+        "last_update": "2026-12-23T01:58:22Z",
         "markets": [
           {
             "key": "h2h",
-            "last_update": "2026-12-22T20:14:23Z",
+            "last_update": "2026-12-23T01:58:22Z",
             "outcomes": [
               {
                 "name": "Minnesota Timberwolves",
@@ -1790,17 +3764,63 @@
           },
           {
             "key": "spreads",
-            "last_update": "2026-12-22T20:14:23Z",
+            "last_update": "2026-12-23T01:58:22Z",
             "outcomes": [
               {
                 "name": "Minnesota Timberwolves",
-                "price": 1.91,
+                "price": 1.87,
                 "point": -3.5
               },
               {
                 "name": "Oklahoma City Thunder",
-                "price": 1.91,
+                "price": 1.95,
                 "point": 3.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betonlineag",
+        "title": "BetOnline.ag",
+        "last_update": "2026-12-23T01:58:58Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Minnesota Timberwolves",
+                "price": 1.87,
+                "point": -4.5
+              },
+              {
+                "name": "Oklahoma City Thunder",
+                "price": 1.95,
+                "point": 4.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "lowvig",
+        "title": "LowVig.ag",
+        "last_update": "2026-12-23T01:58:54Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:54Z",
+            "outcomes": [
+              {
+                "name": "Minnesota Timberwolves",
+                "price": 1.9,
+                "point": -4.5
+              },
+              {
+                "name": "Oklahoma City Thunder",
+                "price": 1.99,
+                "point": 4.5
               }
             ]
           }
@@ -1819,34 +3839,34 @@
       {
         "key": "fanduel",
         "title": "FanDuel",
-        "last_update": "2026-12-22T20:15:24Z",
+        "last_update": "2026-12-23T01:58:58Z",
         "markets": [
           {
             "key": "h2h",
-            "last_update": "2026-12-22T20:15:24Z",
+            "last_update": "2026-12-23T01:58:58Z",
             "outcomes": [
               {
                 "name": "Denver Nuggets",
-                "price": 1.89
+                "price": 1.86
               },
               {
                 "name": "Golden State Warriors",
-                "price": 1.96
+                "price": 1.98
               }
             ]
           },
           {
             "key": "spreads",
-            "last_update": "2026-12-22T20:15:24Z",
+            "last_update": "2026-12-23T01:58:58Z",
             "outcomes": [
               {
                 "name": "Denver Nuggets",
-                "price": 1.96,
+                "price": 1.94,
                 "point": -1.5
               },
               {
                 "name": "Golden State Warriors",
-                "price": 1.85,
+                "price": 1.88,
                 "point": 1.5
               }
             ]
@@ -1856,35 +3876,35 @@
       {
         "key": "betrivers",
         "title": "BetRivers",
-        "last_update": "2026-12-22T20:15:10Z",
+        "last_update": "2026-12-23T01:58:58Z",
         "markets": [
           {
             "key": "h2h",
-            "last_update": "2026-12-22T20:15:10Z",
+            "last_update": "2026-12-23T01:58:58Z",
             "outcomes": [
               {
                 "name": "Denver Nuggets",
-                "price": 1.97
+                "price": 1.87
               },
               {
                 "name": "Golden State Warriors",
-                "price": 1.83
+                "price": 1.94
               }
             ]
           },
           {
             "key": "spreads",
-            "last_update": "2026-12-22T20:15:10Z",
+            "last_update": "2026-12-23T01:58:58Z",
             "outcomes": [
               {
                 "name": "Denver Nuggets",
-                "price": 1.82,
-                "point": 1.5
+                "price": 1.83,
+                "point": -0.5
               },
               {
                 "name": "Golden State Warriors",
-                "price": 1.93,
-                "point": -1.5
+                "price": 1.91,
+                "point": 0.5
               }
             ]
           }
@@ -1893,35 +3913,35 @@
       {
         "key": "draftkings",
         "title": "DraftKings",
-        "last_update": "2026-12-22T20:15:30Z",
+        "last_update": "2026-12-23T01:58:20Z",
         "markets": [
           {
             "key": "h2h",
-            "last_update": "2026-12-22T20:15:30Z",
+            "last_update": "2026-12-23T01:58:20Z",
             "outcomes": [
               {
                 "name": "Denver Nuggets",
-                "price": 1.94
+                "price": 1.87
               },
               {
                 "name": "Golden State Warriors",
-                "price": 1.89
+                "price": 1.97
               }
             ]
           },
           {
             "key": "spreads",
-            "last_update": "2026-12-22T20:15:30Z",
+            "last_update": "2026-12-23T01:58:20Z",
             "outcomes": [
               {
                 "name": "Denver Nuggets",
-                "price": 1.83,
-                "point": 1.5
+                "price": 1.96,
+                "point": -1.5
               },
               {
                 "name": "Golden State Warriors",
-                "price": 1.99,
-                "point": -1.5
+                "price": 1.86,
+                "point": 1.5
               }
             ]
           }
@@ -1930,35 +3950,35 @@
       {
         "key": "betmgm",
         "title": "BetMGM",
-        "last_update": "2026-12-22T20:14:59Z",
+        "last_update": "2026-12-23T01:58:46Z",
         "markets": [
           {
             "key": "h2h",
-            "last_update": "2026-12-22T20:14:59Z",
+            "last_update": "2026-12-23T01:58:46Z",
             "outcomes": [
               {
                 "name": "Denver Nuggets",
-                "price": 1.93
+                "price": 1.85
               },
               {
                 "name": "Golden State Warriors",
-                "price": 1.91
+                "price": 1.98
               }
             ]
           },
           {
             "key": "spreads",
-            "last_update": "2026-12-22T20:14:59Z",
+            "last_update": "2026-12-23T01:58:46Z",
             "outcomes": [
               {
                 "name": "Denver Nuggets",
-                "price": 1.93,
-                "point": 0.5
+                "price": 1.95,
+                "point": -1.5
               },
               {
                 "name": "Golden State Warriors",
-                "price": 1.91,
-                "point": -0.5
+                "price": 1.87,
+                "point": 1.5
               }
             ]
           }
@@ -1967,35 +3987,81 @@
       {
         "key": "bovada",
         "title": "Bovada",
-        "last_update": "2026-12-22T20:14:23Z",
+        "last_update": "2026-12-23T01:58:22Z",
         "markets": [
           {
             "key": "h2h",
-            "last_update": "2026-12-22T20:14:23Z",
+            "last_update": "2026-12-23T01:58:22Z",
             "outcomes": [
               {
                 "name": "Denver Nuggets",
-                "price": 1.95
+                "price": 1.87
               },
               {
                 "name": "Golden State Warriors",
-                "price": 1.87
+                "price": 1.95
               }
             ]
           },
           {
             "key": "spreads",
-            "last_update": "2026-12-22T20:14:23Z",
+            "last_update": "2026-12-23T01:58:22Z",
             "outcomes": [
               {
                 "name": "Denver Nuggets",
-                "price": 1.83,
-                "point": 1.5
+                "price": 1.95,
+                "point": -1.5
               },
               {
                 "name": "Golden State Warriors",
-                "price": 2,
+                "price": 1.87,
+                "point": 1.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betonlineag",
+        "title": "BetOnline.ag",
+        "last_update": "2026-12-23T01:58:58Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:58Z",
+            "outcomes": [
+              {
+                "name": "Denver Nuggets",
+                "price": 1.95,
                 "point": -1.5
+              },
+              {
+                "name": "Golden State Warriors",
+                "price": 1.87,
+                "point": 1.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "lowvig",
+        "title": "LowVig.ag",
+        "last_update": "2026-12-23T01:58:54Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-23T01:58:54Z",
+            "outcomes": [
+              {
+                "name": "Denver Nuggets",
+                "price": 1.99,
+                "point": -1.5
+              },
+              {
+                "name": "Golden State Warriors",
+                "price": 1.9,
+                "point": 1.5
               }
             ]
           }
