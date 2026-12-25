@@ -3,10 +3,8 @@ import path from 'path';
 import axios from 'axios';
 import { fileURLToPath } from 'url';
 
-// === 修正部分開始：為了讓 ES Modules 支援 __dirname ===
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
-// === 修正部分結束 ===
 
 // Resolve paths relative to the project root
 // Assuming this script is run from project root or scripts folder

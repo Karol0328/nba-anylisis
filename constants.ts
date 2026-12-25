@@ -1,6 +1,4 @@
 
-import { Game, GameStatus } from './types';
-
 // Helper to create dates relative to now
 const today = new Date();
 export const getRelativeDate = (daysOffset: number, hoursOffset: number = 0) => {

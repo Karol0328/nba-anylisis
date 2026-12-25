@@ -10,7 +10,7 @@ const getApiKey = () => {
     if (typeof process !== 'undefined' && process.env) {
       return process.env.API_KEY || '';
     }
-  } catch (e) {
+  } catch {
     // Ignore error
   }
   return '';
@@ -110,12 +110,13 @@ export const analyzeGame = async (game: Game, lang: Language): Promise<AiPredict
     const prediction = JSON.parse(text) as AiPredictionResponse;
     return prediction;
 
-  } catch (error: any) {
+  } catch (error: unknown) {
     console.error("Gemini Analysis Failed:", error);
     
     let errorMessage = lang === 'zh' ? "AI 分析暫時無法使用。" : "AI Analysis unavailable.";
+    const errorMsg = error instanceof Error ? error.message : '';
     
-    if (error.message && (error.message.includes('429') || error.message.includes('Quota'))) {
+    if (errorMsg && (errorMsg.includes('429') || errorMsg.includes('Quota'))) {
        errorMessage = lang === 'zh' 
         ? "⚠️ 免費 API 額度已達上限。請稍後再試。" 
         : "⚠️ Free API quota exceeded. Please try again later.";

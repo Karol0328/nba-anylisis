@@ -3,6 +3,43 @@ import { Game, GameStatus, TeamStats, OddsSource } from '../types';
 import { TEAMS } from '../constants';
 import { fetchPolymarketEvents, findPolymarketMatch } from './polymarketService';
 
+interface EspnRecord {
+  summary?: string;
+}
+
+interface EspnCompetitor {
+  homeAway: 'home' | 'away';
+  score?: string;
+  records?: EspnRecord[];
+  team: {
+    abbreviation: string;
+    name: string;
+    logo?: string;
+  };
+}
+
+interface EspnCompetition {
+  competitors: EspnCompetitor[];
+  odds?: { details?: string }[];
+}
+
+interface EspnEvent {
+  id: string;
+  date: string;
+  competitions: EspnCompetition[];
+  status: {
+    period?: number;
+    displayClock?: string;
+    type: {
+      state: string;
+    };
+  };
+}
+
+interface EspnScoreboardResponse {
+  events?: EspnEvent[];
+}
+
 const ESPN_API_BASE = 'https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard';
 
 const formatDateForApi = (date: Date): string => {
@@ -30,7 +67,7 @@ const calculateMomentum = (record: string): number => {
         const total = wins + losses;
         if (total === 0) return 0.5;
         return wins / total;
-    } catch (e) {
+    } catch {
         return 0.5;
     }
 };
@@ -68,15 +105,16 @@ export const fetchNbaGames = async (date: Date): Promise<Game[]> => {
 
     if (!espnRes.ok) throw new Error('ESPN API Error');
     
-    const espnData = await espnRes.json();
+    const espnData = (await espnRes.json()) as EspnScoreboardResponse;
     const events = espnData.events || [];
 
-    return events.map((event: any) => {
+    return events.flatMap((event): Game[] => {
       const competition = event.competitions[0];
       const competitors = competition.competitors;
       
-      const homeComp = competitors.find((c: any) => c.homeAway === 'home');
-      const awayComp = competitors.find((c: any) => c.homeAway === 'away');
+      const homeComp = competitors.find((c) => c.homeAway === 'home');
+      const awayComp = competitors.find((c) => c.homeAway === 'away');
+      if (!homeComp || !awayComp) return [];
 
       const homeId = homeComp.team.abbreviation;
       const awayId = awayComp.team.abbreviation;
@@ -163,7 +201,7 @@ export const fetchNbaGames = async (date: Date): Promise<Game[]> => {
                       isClosingOdds = true;
                       loadedFromCache = true;
                   }
-              } catch (e) {
+              } catch {
                   // Corrupt cache, proceed to fallback
               }
           }
@@ -229,7 +267,7 @@ export const fetchNbaGames = async (date: Date): Promise<Game[]> => {
                  };
                  localStorage.setItem(cacheKey, JSON.stringify(snapshot));
              }
-          } catch (e) {
+          } catch {
             // Storage quota full or disabled
           }
       }
@@ -253,21 +291,21 @@ export const fetchNbaGames = async (date: Date): Promise<Game[]> => {
 
       // If the game is Finished, we verify if the pick was correct
       if (status === GameStatus.FINISHED) {
-          const homeScore = parseInt(homeComp.score);
-          const awayScore = parseInt(awayComp.score);
+          const homeScore = parseInt(homeComp.score ?? '');
+          const awayScore = parseInt(awayComp.score ?? '');
           const actualWinnerId = homeScore > awayScore ? homeId : awayId;
           
           predictionCorrect = (systemPredictedWinnerId === actualWinnerId);
       }
 
-      return {
+      return [{
         id: event.id,
         homeTeam: homeStats,
         awayTeam: awayStats,
         startTime: event.date,
         status: status,
-        homeScore: parseInt(homeComp.score),
-        awayScore: parseInt(awayComp.score),
+        homeScore: parseInt(homeComp.score ?? ''),
+        awayScore: parseInt(awayComp.score ?? ''),
         currentQuarter: event.status.period,
         clock: event.status.displayClock,
         
@@ -285,7 +323,7 @@ export const fetchNbaGames = async (date: Date): Promise<Game[]> => {
           awayWinProb,
           volumeUsd
         }
-      } as Game;
+      }];
     });
 
   } catch (error) {
